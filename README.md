@@ -72,7 +72,7 @@ Welcome to my GitHub profile! I'm a passionate **Python developer** with a stron
     <img src="https://i.sstatic.net/gVE0j.png" alt="linkedin"> LinkedIn
   </a> &nbsp; 
 
-  <a href="https://jthhn.github.io/Portfolio/" target="_blank" rel="noopener noreferrer">
+  <a href="https://portfolio-alpha-lac-44.vercel.app/" target="_blank" rel="noopener noreferrer">
     Check out my portfolio
   </a> 
 
