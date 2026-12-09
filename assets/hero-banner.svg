@@ -117,13 +117,13 @@
     <!-- Domain Focus Pills -->
     <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="600">
       <rect x="134" y="170" width="160" height="30" rx="8" fill="#171530" stroke="#4c1d95" stroke-width="1.1"/>
-      <text x="214" y="189" text-anchor="middle" fill="#e2e8f0">&lt;/&gt; Full-Stack &amp; APIs</text>
+      <text x="214" y="189" text-anchor="middle" fill="#e2e8f0">&lt;/&gt; Backend &amp; APIs</text>
 
       <rect x="306" y="170" width="176" height="30" rx="8" fill="#171530" stroke="#4c1d95" stroke-width="1.1"/>
-      <text x="394" y="189" text-anchor="middle" fill="#e2e8f0">⚡ Linux &amp; HA Infra</text>
+      <text x="394" y="189" text-anchor="middle" fill="#e2e8f0">⚡ Linux &amp; Containers</text>
 
       <rect x="494" y="170" width="170" height="30" rx="8" fill="#171530" stroke="#0e7490" stroke-width="1.1"/>
-      <text x="579" y="189" text-anchor="middle" fill="#e2e8f0">🛡 PKI &amp; Net Security</text>
+      <text x="579" y="189" text-anchor="middle" fill="#e2e8f0">⚙ DevOps &amp; CI/CD</text>
 
       <rect x="676" y="170" width="150" height="30" rx="8" fill="#171530" stroke="#0e7490" stroke-width="1.1"/>
       <text x="751" y="189" text-anchor="middle" fill="#e2e8f0">◈ Problem Solver</text>
@@ -131,26 +131,26 @@
 
     <!-- Bottom Tech Chip Strip -->
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
-      <rect x="214" y="218" width="72" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="250" y="234" text-anchor="middle" fill="#a5f3fc">Python</text>
+      <rect x="206" y="218" width="72" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="242" y="234" text-anchor="middle" fill="#a5f3fc">Python</text>
 
-      <rect x="294" y="218" width="66" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="327" y="234" text-anchor="middle" fill="#c4b5fd">Linux</text>
+      <rect x="286" y="218" width="66" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="319" y="234" text-anchor="middle" fill="#c4b5fd">Linux</text>
 
-      <rect x="368" y="218" width="72" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="404" y="234" text-anchor="middle" fill="#a5f3fc">Docker</text>
+      <rect x="360" y="218" width="72" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="396" y="234" text-anchor="middle" fill="#a5f3fc">Docker</text>
 
-      <rect x="448" y="218" width="76" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="486" y="234" text-anchor="middle" fill="#c4b5fd">Ansible</text>
+      <rect x="440" y="218" width="76" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="478" y="234" text-anchor="middle" fill="#c4b5fd">Ansible</text>
 
-      <rect x="532" y="218" width="84" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="574" y="234" text-anchor="middle" fill="#a5f3fc">eBPF/XDP</text>
+      <rect x="524" y="218" width="70" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="559" y="234" text-anchor="middle" fill="#a5f3fc">Django</text>
 
-      <rect x="624" y="218" width="66" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="657" y="234" text-anchor="middle" fill="#c4b5fd">Nginx</text>
+      <rect x="602" y="218" width="66" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="635" y="234" text-anchor="middle" fill="#c4b5fd">Nginx</text>
 
-      <rect x="698" y="218" width="70" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="733" y="234" text-anchor="middle" fill="#a5f3fc">Django</text>
+      <rect x="676" y="218" width="88" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="720" y="234" text-anchor="middle" fill="#a5f3fc">PostgreSQL</text>
     </g>
 
     <!-- Outer Border -->
