@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-label="Systems Architecture and Engineering Command Center">
+  <defs>
+    <linearGradient id="cmdBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090b16"/>
+      <stop offset="50%" stop-color="#131129"/>
+      <stop offset="100%" stop-color="#1a1235"/>
+    </linearGradient>
+    <linearGradient id="cmdBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6d28d9" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.75"/>
+    </linearGradient>
+    <clipPath id="cmdClip">
+      <rect width="960" height="250" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cmdClip)">
+    <rect width="960" height="250" fill="url(#cmdBg)"/>
+
+    <!-- Top Chrome Header -->
+    <rect x="0" y="0" width="960" height="36" fill="#0d0f1f" fill-opacity="0.9"/>
+    <line x1="0" y1="36" x2="960" y2="36" stroke="#292350" stroke-width="1"/>
+    <circle cx="22" cy="18" r="4.2" fill="#f87171" opacity="0.85"/>
+    <circle cx="38" cy="18" r="4.2" fill="#fbbf24" opacity="0.85"/>
+    <circle cx="54" cy="18" r="4.2" fill="#34d399" opacity="0.85"/>
+    <text x="74" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#c4b5fd" letter-spacing="1.2">ENGINEERING COMMAND CENTER · PRODUCTION MINDSET</text>
+
+    <circle cx="808" cy="18" r="3.8" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="820" y="22" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#6ee7b7">SYSTEMS OPTIMAL</text>
+
+    <!-- MODULE 01: L7 HA, Proxies & DNS/TLS -->
+    <g transform="translate(22, 54)">
+      <rect width="292" height="174" rx="12" fill="#101226" stroke="#3b2d6b" stroke-width="1.2"/>
+      <text x="16" y="24" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#38bdf8" letter-spacing="1">01 // L7 HA &amp; WEB EDGE</text>
+      <line x1="16" y1="34" x2="276" y2="34" stroke="#251f49" stroke-width="1"/>
+
+      <!-- Animated Edge Flow Diagram -->
+      <rect x="16" y="48" width="66" height="36" rx="7" fill="#161430" stroke="#38bdf8" stroke-width="1.2"/>
+      <text x="49" y="64" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#a5f3fc">DNS</text>
+      <text x="49" y="77" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#94a3b8">TLS Certs</text>
+
+      <rect x="114" y="45" width="76" height="42" rx="8" fill="#1e1542" stroke="#a855f7" stroke-width="1.4"/>
+      <text x="152" y="64" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#e9d5ff">L7 HA</text>
+      <text x="152" y="78" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.2" fill="#34d399">Nginx/Apache</text>
+
+      <rect x="220" y="48" width="56" height="36" rx="7" fill="#161430" stroke="#34d399" stroke-width="1.2"/>
+      <text x="248" y="64" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#6ee7b7">APPS</text>
+      <text x="248" y="77" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#94a3b8">Proxies</text>
+
+      <line x1="82" y1="66" x2="114" y2="66" stroke="#38bdf8" stroke-width="1.4"/>
+      <line x1="190" y1="66" x2="220" y2="66" stroke="#34d399" stroke-width="1.4"/>
+      <circle r="2.8" fill="#38bdf8"><animateMotion dur="1.5s" repeatCount="indefinite" path="M 82 66 L 114 66"/></circle>
+      <circle r="2.8" fill="#34d399"><animateMotion dur="1.5s" repeatCount="indefinite" path="M 190 66 L 220 66"/></circle>
+
+      <!-- Highlights -->
+      <text x="16" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#cbd5e1">• Multi-app L7 failover &amp; proxy tuning</text>
+      <text x="16" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#cbd5e1">• Automated TLS certs &amp; DNS resolution</text>
+      <text x="16" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#67e8f9" font-weight="600">• Zero-toil edge bottleneck diagnostics</text>
+    </g>
+
+    <!-- MODULE 02: Hardening, SIEM, Ports & VPN -->
+    <g transform="translate(334, 54)">
+      <rect width="292" height="174" rx="12" fill="#101226" stroke="#3b2d6b" stroke-width="1.2"/>
+      <text x="16" y="24" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#c084fc" letter-spacing="1">02 // HARDENING, SIEM &amp; VPN</text>
+      <line x1="16" y1="34" x2="276" y2="34" stroke="#251f49" stroke-width="1"/>
+
+      <!-- Rotating Security Ring + Status -->
+      <g transform="translate(20, 44)">
+        <circle cx="24" cy="24" r="21" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="5 3">
+          <animateTransform attributeName="transform" type="rotate" from="0 24 24" to="360 24 24" dur="12s" repeatCount="indefinite"/>
+        </circle>
+        <path d="M 24 10 L 36 15 V 25 C 36 32 31 37 24 40 C 17 37 12 32 12 25 V 15 Z" fill="#1e1542" stroke="#a855f7" stroke-width="1.4"/>
+        <path d="M 19 25 L 23 29 L 30 21" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <g font-family="ui-monospace, monospace" font-size="10">
+        <text x="82" y="57" fill="#6ee7b7">PORTS      [HARDENED ✓]</text>
+        <text x="82" y="72" fill="#a5f3fc">SIEM AGENT [ACTIVE   ✓]</text>
+        <text x="82" y="87" fill="#c4b5fd">VPN TUNNEL [SECURE   ✓]</text>
+      </g>
+
+      <!-- Highlights -->
+      <text x="16" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#cbd5e1">• Listening port &amp; attack-surface audits</text>
+      <text x="16" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#cbd5e1">• SIEM agent deployment &amp; log telemetry</text>
+      <text x="16" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#c4b5fd" font-weight="600">• Encrypted VPNs &amp; OS-level hardening</text>
+    </g>
+
+    <!-- MODULE 03: Monitoring, Hypervisors & Patching -->
+    <g transform="translate(646, 54)">
+      <rect width="292" height="174" rx="12" fill="#101226" stroke="#3b2d6b" stroke-width="1.2"/>
+      <text x="16" y="24" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#34d399" letter-spacing="1">03 // ALERTS, HYPERVISORS &amp; OPS</text>
+      <line x1="16" y1="34" x2="276" y2="34" stroke="#251f49" stroke-width="1"/>
+
+      <!-- Animated Telemetry Bars -->
+      <rect x="16" y="45" width="260" height="44" rx="8" fill="#0b0d1b" stroke="#251f49" stroke-width="1"/>
+      <g transform="translate(26, 54)" fill="#38bdf8">
+        <rect x="0" y="10" width="8" height="16" rx="2"><animate attributeName="height" values="10;24;14;20;10" dur="2.1s" repeatCount="indefinite"/><animate attributeName="y" values="16;2;12;6;16" dur="2.1s" repeatCount="indefinite"/></rect>
+        <rect x="13" y="4" width="8" height="22" rx="2" fill="#a855f7"><animate attributeName="height" values="22;12;26;16;22" dur="1.9s" repeatCount="indefinite"/><animate attributeName="y" values="4;14;0;10;4" dur="1.9s" repeatCount="indefinite"/></rect>
+        <rect x="26" y="8" width="8" height="18" rx="2" fill="#34d399"><animate attributeName="height" values="18;26;12;22;18" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="8;0;14;4;8" dur="2.4s" repeatCount="indefinite"/></rect>
+        <rect x="39" y="2" width="8" height="24" rx="2"><animate attributeName="height" values="24;14;22;18;24" dur="2.2s" repeatCount="indefinite"/><animate attributeName="y" values="2;12;4;8;2" dur="2.2s" repeatCount="indefinite"/></rect>
+        <rect x="52" y="6" width="8" height="20" rx="2" fill="#a855f7"><animate attributeName="height" values="20;10;24;14;20" dur="2.0s" repeatCount="indefinite"/><animate attributeName="y" values="6;16;2;12;6" dur="2.0s" repeatCount="indefinite"/></rect>
+      </g>
+      <text x="104" y="64" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#a5f3fc">PROMETHEUS · GRAFANA</text>
+      <text x="104" y="79" font-family="ui-monospace, monospace" font-size="8.8" fill="#6ee7b7">Alert Rules &amp; Patching ✓</text>
+
+      <!-- Highlights -->
+      <text x="16" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#cbd5e1">• Grafana dashboards &amp; proactive alerts</text>
+      <text x="16" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#cbd5e1">• Ubuntu/Linux hypervisors &amp; Docker ops</text>
+      <text x="16" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#6ee7b7" font-weight="600">• Ansible automation &amp; server patching</text>
+    </g>
+
+    <!-- Outer Border -->
+    <rect x="1" y="1" width="958" height="248" rx="17" fill="none" stroke="url(#cmdBorder)" stroke-width="1.6"/>
+  </g>
+</svg>
