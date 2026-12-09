@@ -12,13 +12,6 @@
 
 <br/>
 
-<!-- Role & Engineering Focus Pills -->
-![Role](https://img.shields.io/badge/Role-Linux_Systems_%26_Infra_Engineer-7c3aed?style=flat-square&labelColor=131129)
-![Expertise](https://img.shields.io/badge/Expertise-L7_HA_%E2%80%A2_VPN_%E2%80%A2_DNS%2FTLS_%E2%80%A2_Monitoring-0891b2?style=flat-square&labelColor=131129)
-![Mindset](https://img.shields.io/badge/Mindset-Diagnose_%E2%80%A2_Fix_%E2%80%A2_Automate-6d28d9?style=flat-square&labelColor=131129)
-
-<br/>
-
 <!-- Connect Buttons -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jithin-a-m-)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=c084fc)](https://github.com/jthhn?tab=repositories)
@@ -32,142 +25,85 @@
 
 ## ✦ About Me
 
-<table>
-<tr>
-<td width="58%" valign="top">
+<img align="right" width="37%" src="./assets/night-coder.gif" alt="Late-Night Systems Engineering Workspace" />
 
 ```typescript
 const jithin = {
   role: "Linux Systems & Infrastructure Engineer",
   education: "Masters",
   expertise: [
-    "L7 High Availability, Proxies (Nginx / Apache) & TLS Certs",
-    "Networking, DNS, VPN Tunnels, Ports & System Hardening",
-    "Linux (Ubuntu), Hypervisors, Docker & Server Patching",
-    "Prometheus, Grafana Alerting & SIEM Agent Monitoring",
+    "L7 HA, Nginx / Apache Proxies & TLS Certs",
+    "System Hardening, Listening Ports, DNS & VPN",
+    "Linux (Ubuntu), Hypervisors, Docker & Patching",
+    "Prometheus, Grafana Alerts & SIEM Agents",
   ],
-  whatIFix: {
-    edge: "L7 HA failover, proxy timeouts, DNS & TLS certificates",
-    security: "System hardening, port audits, VPNs & SIEM agents",
-    infra: "Multi-app hosting, hypervisors, Docker & server patching",
-    observability: "Prometheus exporters, Grafana dashboards & alerts",
-  },
-  philosophy: "Diagnose the root cause, fix with expertise, and automate it.",
+  mindset: "Fix with expertise. Build whatever is required.",
 };
 ```
 
-> *"Simplicity is prerequisite for reliability."*
-> — **Edsger W. Dijkstra**
+> *"Simplicity is prerequisite for reliability."* — **Edsger W. Dijkstra**
 
-- ⚡ **Fix With Expertise:** From **L7 HA proxies, DNS, TLS certs, and VPNs** to **system hardening, port security, SIEM agents, hypervisors, Docker, and Grafana alerting** across multi-application environments — I track down root causes cleanly and harden systems against repeat failures.
-- 🛠️ **Build On Demand:** Not limited to one stack — whether the requirement calls for **Ansible automation**, custom **Python/Bash tooling**, or full applications, I have built before and deliver what is needed.
+- ⚡ **Fix With Expertise:** Diagnosing and resolving **L7 HA routing, reverse/forward proxies, DNS, TLS certs, VPNs, hypervisors, Linux/Ubuntu, SIEM agents, port hardening, and Prometheus/Grafana alerts** across multi-application environments.
+- 🛠️ **Build On Demand:** Whether the requirement calls for **Ansible automation**, custom **Python/Bash tooling**, or full applications, I ship clean solutions fast.
 
-</td>
-<td width="42%" valign="middle" align="center">
-  <img src="./assets/night-coder.gif" width="100%" alt="Late-Night Systems Engineering Workspace" />
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 <div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
 
-## ⚡ What I Fix & Engineer With Expertise
+## ⚡ Core Capabilities
 
-| Domain | Core Technologies | Problems Solved |
+| Domain | Stack & Focus | What I Fix & Deliver |
 | :--- | :--- | :--- |
-| **L7 HA & Web Edge** | `Nginx` `Apache` `L7 HA` `Proxies` `TLS Certs` | Architecting L7 high-availability routing across diverse applications, SSL/TLS cert lifecycles & renewal, upstream tuning, and resolving `502`/`504` edge bottlenecks. |
-| **Security, Hardening & VPN** | `System Hardening` `Ports & Firewalls` `SIEM Agents` `VPN` `DNS` | Locking down listening ports & attack surfaces, deploying and monitoring SIEM agents, hardening Linux hosts, and troubleshooting DNS, TLS trust, and VPN tunnels. |
-| **Monitoring, Alerts & Patching** | `Prometheus` `Grafana` `Alerting` `Server Patching` | Building telemetry dashboards, actionable Grafana/Prometheus alert rules, TLS expiry & app health checks, and disciplined OS & security patching. |
-| **Linux, Hypervisors & Automation** | `Linux` `Ubuntu` `Hypervisors` `Docker` `Ansible` `Python` `Bash` | Managing virtualized hypervisor & multi-app container workloads, debugging `systemd`/service failures, and automating fleet operations. |
+| **L7 HA & Web Edge** | `Nginx` `Apache` `L7 HA` `Proxies` `TLS Certs` | High-availability L7 routing across apps, TLS cert lifecycle & renewals, and resolving `502`/`504` edge bottlenecks. |
+| **Security, Ports & VPN** | `System Hardening` `Ports` `SIEM Agents` `VPN` `DNS` | Locking down ports & attack surfaces, SIEM agent monitoring, host hardening, and DNS/VPN troubleshooting. |
+| **Monitoring & Patching** | `Prometheus` `Grafana` `Alerting` `Server Patching` | Live metrics, actionable Grafana/Prometheus alert rules, TLS & app health checks, and clean OS patching. |
+| **Linux & Automation** | `Linux` `Ubuntu` `Hypervisors` `Docker` `Ansible` `Python` `Bash` | Hypervisor & container infrastructure, root-cause `systemd` debugging, and zero-toil fleet automation. |
 
 <div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
 
-## 🛠 Tech Stack & Engineering Arsenal
+## 🛠 Tech Stack
 
 <div align="center">
 
-**Infrastructure, Containers & Observability**
-
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,docker,ansible,nginx,prometheus,grafana,postgres,mysql,redis&perline=11" alt="Infrastructure and Databases" />
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,docker,ansible,nginx,prometheus,grafana,postgres,mysql,redis&perline=11" alt="Infrastructure and Observability" />
+</a>
+<br/><br/>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,bash,c,js,ts,django,flask,react,git,github,neovim&perline=11" alt="Languages and Tooling" />
 </a>
 
 <br/><br/>
-
-**Core Systems, Networking & Edge Capabilities**
 
 ![Apache HTTP](https://img.shields.io/badge/Apache_HTTP-D22128?style=flat-square&logo=apache&logoColor=white)
-![L7 High Availability](https://img.shields.io/badge/L7_High_Availability-7c3aed?style=flat-square&logo=nginx&logoColor=white)
-![Reverse & Forward Proxies](https://img.shields.io/badge/Proxies-1e1b4b?style=flat-square&logo=cloudflare&logoColor=38bdf8)
-![VPN Networking](https://img.shields.io/badge/VPN_Networking-88171A?style=flat-square&logo=wireguard&logoColor=white)
+![L7 High Availability](https://img.shields.io/badge/L7_HA-7c3aed?style=flat-square&logo=nginx&logoColor=white)
+![Proxies](https://img.shields.io/badge/Proxies-1e1b4b?style=flat-square&logo=cloudflare&logoColor=38bdf8)
+![VPN](https://img.shields.io/badge/VPN-88171A?style=flat-square&logo=wireguard&logoColor=white)
 ![DNS & TLS Certs](https://img.shields.io/badge/DNS_%26_TLS_Certs-0891b2?style=flat-square&logo=letsencrypt&logoColor=white)
 ![SIEM Agents](https://img.shields.io/badge/SIEM_Agents-6d28d9?style=flat-square&logo=elastic&logoColor=white)
-![System Hardening](https://img.shields.io/badge/System_Hardening_%26_Ports-0f172a?style=flat-square&logo=linux&logoColor=34d399)
+![System Hardening & Ports](https://img.shields.io/badge/System_Hardening_%26_Ports-0f172a?style=flat-square&logo=linux&logoColor=34d399)
 ![Hypervisors](https://img.shields.io/badge/Hypervisors-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![Grafana Alerting](https://img.shields.io/badge/Monitoring_%26_Alerts-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Grafana Alerts](https://img.shields.io/badge/Grafana_Alerts-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Server Patching](https://img.shields.io/badge/Server_Patching-131129?style=flat-square&logo=ubuntu&logoColor=E95420)
-
-<br/><br/>
-
-**Languages, Tooling & On-Demand Builds**
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,bash,c,js,ts,html,css,django,flask,react,tailwind&perline=11" alt="Languages and Frameworks" />
-</a>
-<br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,neovim,vscode,postman,selenium,vim,md&perline=10" alt="Developer Tooling" />
-</a>
 
 </div>
 
 <div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
 
-## 📊 GitHub Analytics & Live Activity
+## 📊 GitHub Analytics
 
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jthhn&theme=tokyonight&hide_border=true&ring=A855F7&fire=38BDF8&currStreakLabel=C084FC" alt="GitHub Streak Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jthhn&theme=tokyonight" width="48%" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jthhn&theme=tokyonight" width="48%" alt="Top Languages" />
+</p>
+
+<br/>
+
+<!-- Custom Animated Midnight-Violet Footer -->
 <div align="center">
-
-<!-- Live Streak & Total Contributions -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jthhn&theme=tokyonight&hide_border=true&ring=A855F7&fire=38BDF8&currStreakLabel=C084FC" alt="GitHub Streak Stats" />
-
-<br/>
-
-<!-- Contribution Activity Graph -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jthhn&theme=tokyonight" width="94%" alt="GitHub Contribution Profile Details" />
-
-<br/>
-
-<!-- 2x2 Analytics Grid -->
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jthhn&theme=tokyonight" width="100%" alt="Top Languages by Repo" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jthhn&theme=tokyonight&utcOffset=5.5" width="100%" alt="Commits by Hour (UTC +5:30)" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jthhn&theme=tokyonight" width="100%" alt="GitHub Stats Summary" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jthhn&theme=tokyonight" width="100%" alt="Top Languages by Commit" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- Animated Contribution Snake (powered by .github/workflows/snake.yml) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jthhn/jthhn/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jthhn/jthhn/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/jthhn/jthhn/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b1d6a,100:0891b2&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer-banner.svg" width="100%" alt="Diagnose · Harden · Automate · Resolve" />
 </div>
