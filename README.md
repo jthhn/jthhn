@@ -1,20 +1,20 @@
 <div align="center">
 
 <!-- Animated Midnight-Violet Hero Banner -->
-<img src="./assets/hero-banner.svg" width="100%" alt="Jithin A M — MCA, Systems & Software Engineer" />
+<img src="./assets/hero-banner.svg" width="100%" alt="Jithin A M — Linux Systems & Infrastructure Engineer" />
 
 <br/><br/>
 
 <!-- Animated Typing Headline -->
 <a href="https://github.com/jthhn">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=A855F7&center=true&vCenter=true&width=760&lines=MCA+%40+Amrita+University+%C2%B7+Systems+%26+Software+Engineer;Solving+Complex+Infrastructure%2C+Networking+%26+Backend+Problems;eBPF%2FXDP+Load+Balancing+%C2%B7+Zero-Touch+PKI+%C2%B7+HA+Reverse+Proxies;Python+%C2%B7+Linux+%C2%B7+Docker+%C2%B7+Ansible+%C2%B7+Django+%C2%B7+Proxmox" alt="Animated Engineer Headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=A855F7&center=true&vCenter=true&width=760&lines=Linux+Systems+%26+Infrastructure+Engineer;DevOps+%C2%B7+Platform+%26+Python+Backend+Engineer;eBPF%2FXDP+Load+Balancing+%C2%B7+Zero-Touch+PKI+%C2%B7+HA+Reverse+Proxies;Python+%C2%B7+Linux+%C2%B7+Docker+%C2%B7+Ansible+%C2%B7+Django+%C2%B7+Proxmox" alt="Animated Engineer Headline" />
 </a>
 
 <br/>
 
-<!-- Identity & Mindset Pills -->
-![MCA](https://img.shields.io/badge/MCA-Amrita_University-7c3aed?style=flat-square&labelColor=131129)
-![Focus](https://img.shields.io/badge/Focus-Systems_%26_Software_Engineering-0891b2?style=flat-square&labelColor=131129)
+<!-- Role & Engineering Focus Pills -->
+![Role](https://img.shields.io/badge/Role-Linux_Systems_%26_Infra_Engineer-7c3aed?style=flat-square&labelColor=131129)
+![Specialties](https://img.shields.io/badge/Stack-DevOps_%E2%80%A2_Python_%E2%80%A2_Cloud_%26_PKI-0891b2?style=flat-square&labelColor=131129)
 ![Mindset](https://img.shields.io/badge/Mindset-Architect_%E2%80%A2_Automate_%E2%80%A2_Solve-6d28d9?style=flat-square&labelColor=131129)
 
 <br/>
@@ -38,11 +38,12 @@
 
 ```typescript
 const jithin = {
-  degree: "Master of Computer Applications (MCA) — Amrita University",
-  background: "B.Sc. Computer Science · Python & Django Engineering",
+  role: "Linux Systems & Infrastructure Engineer",
+  specialties: ["DevOps & Automation", "Python & Django Backend", "Network Security"],
+  education: "Masters",
   focus: [
     "Linux Infrastructure & High-Availability Systems",
-    "Kernel-Level Networking (eBPF/XDP) & Security",
+    "Kernel-Level Networking (eBPF/XDP) & PKI Security",
     "Automation Pipelines & Full-Stack Backends",
   ],
   whatISolve: {
