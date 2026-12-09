@@ -7,14 +7,14 @@
 
 <!-- Animated Typing Headline -->
 <a href="https://github.com/jthhn">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=A855F7&center=true&vCenter=true&width=760&lines=Linux+Systems+%26+Infrastructure+Engineer;DevOps+%C2%B7+Platform+%26+Python+Backend+Engineer;Solving+Complex+Systems%2C+Automation+%26+API+Challenges;Python+%C2%B7+Linux+%C2%B7+Docker+%C2%B7+Ansible+%C2%B7+Django+%C2%B7+React" alt="Animated Engineer Headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=A855F7&center=true&vCenter=true&width=760&lines=Linux+Systems+%26+Infrastructure+Engineer;Automation%2C+DevOps+%26+Problem-Solving+at+Scale;I+Build+Whatever+the+Requirement+Demands;Linux+%C2%B7+Python+%C2%B7+Bash+%C2%B7+Docker+%C2%B7+Ansible+%C2%B7+Nginx" alt="Animated Engineer Headline" />
 </a>
 
 <br/>
 
 <!-- Role & Engineering Focus Pills -->
 ![Role](https://img.shields.io/badge/Role-Linux_Systems_%26_Infra_Engineer-7c3aed?style=flat-square&labelColor=131129)
-![Specialties](https://img.shields.io/badge/Stack-DevOps_%E2%80%A2_Python_%E2%80%A2_Backend_%26_Cloud-0891b2?style=flat-square&labelColor=131129)
+![Specialties](https://img.shields.io/badge/Focus-Automation_%E2%80%A2_Systems_%E2%80%A2_Custom_Builds-0891b2?style=flat-square&labelColor=131129)
 ![Mindset](https://img.shields.io/badge/Mindset-Architect_%E2%80%A2_Automate_%E2%80%A2_Solve-6d28d9?style=flat-square&labelColor=131129)
 
 <br/>
@@ -39,28 +39,28 @@
 ```typescript
 const jithin = {
   role: "Linux Systems & Infrastructure Engineer",
-  specialties: ["DevOps & Automation", "Python & Django Backend", "System Architecture"],
+  specialties: ["Linux & Infrastructure", "DevOps & Automation", "Requirement-Driven Builds"],
   education: "Masters",
   focus: [
-    "Scalable Linux Infrastructure & Containerized Workloads",
-    "Automation Pipelines & CI/CD Workflows",
-    "REST APIs, Data Engines & Full-Stack Systems",
+    "Resilient Linux Systems & Containerized Infrastructure",
+    "Automation Pipelines, Scripting & Operational Tooling",
+    "Building Whatever the Requirement Demands",
   ],
-  whatISolve: {
-    automation: "Eliminating manual ops with Python & Ansible",
-    backends: "Containerized Django REST & Flask architectures",
-    reliability: "Hardening services, networking & observability",
-    software: "Custom data tools, scrapers & interactive web apps",
+  approach: {
+    infrastructure: "Design, harden & automate Linux and container stacks",
+    automation: "Eliminate manual toil with Python, Bash & Ansible",
+    execution: "Built custom tools & apps before — ready to build anything needed",
+    problemSolving: "Diagnose root causes fast and ship clean solutions",
   },
-  philosophy: "Engineer clean solutions that hold up under real load.",
+  philosophy: "No fixed box — understand the problem, meet the requirement, deliver.",
 };
 ```
 
 > *"Simplicity is prerequisite for reliability."*
 > — **Edsger W. Dijkstra**
 
-- ⚡ **Problem-First Engineering:** Focused on turning complex technical bottlenecks into clean, automated, and reliable software and infrastructure.
-- 🛠️ **Full-Spectrum Ownership:** Equally comfortable architecting **Python/Django APIs**, automating **Linux & Docker** workflows, and shipping end-to-end web systems.
+- ⚡ **Requirement-Driven Execution:** Not boxed into a single framework — whether a project needs Linux automation, custom Python tooling, APIs, or full applications, I have built it before and can build whatever the requirement demands.
+- 🛠️ **Systems-First Mindset:** Focused on root-cause problem solving, reliable infrastructure, clean automation, and maintainable delivery.
 
 </td>
 <td width="42%" valign="middle" align="center">
@@ -102,6 +102,8 @@ const jithin = {
 <div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
 
 ## 🚀 Featured Projects
+
+> *Open-source builds demonstrating my ability to design and ship custom tooling, APIs, and applications on demand.*
 
 <div align="center">
 <table>
