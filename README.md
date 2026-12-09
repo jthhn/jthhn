@@ -7,15 +7,15 @@
 
 <!-- Animated Typing Headline -->
 <a href="https://github.com/jthhn">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=A855F7&center=true&vCenter=true&width=760&lines=Linux+Systems+%26+Infrastructure+Engineer;Automation%2C+DevOps+%26+Problem-Solving+at+Scale;I+Build+Whatever+the+Requirement+Demands;Linux+%C2%B7+Python+%C2%B7+Bash+%C2%B7+Docker+%C2%B7+Ansible+%C2%B7+Nginx" alt="Animated Engineer Headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=A855F7&center=true&vCenter=true&width=780&lines=Linux+Systems+%26+Infrastructure+Engineer;Fixing+L7+HA%2C+Proxies%2C+DNS%2C+TLS+%26+VPN+Architecture;Prometheus+%26+Grafana+Alerting+%C2%B7+Docker+%C2%B7+Ansible+%C2%B7+Hypervisors;I+Build+%26+Fix+Whatever+the+Requirement+Demands" alt="Animated Engineer Headline" />
 </a>
 
 <br/>
 
 <!-- Role & Engineering Focus Pills -->
 ![Role](https://img.shields.io/badge/Role-Linux_Systems_%26_Infra_Engineer-7c3aed?style=flat-square&labelColor=131129)
-![Specialties](https://img.shields.io/badge/Focus-Automation_%E2%80%A2_Systems_%E2%80%A2_Custom_Builds-0891b2?style=flat-square&labelColor=131129)
-![Mindset](https://img.shields.io/badge/Mindset-Architect_%E2%80%A2_Automate_%E2%80%A2_Solve-6d28d9?style=flat-square&labelColor=131129)
+![Expertise](https://img.shields.io/badge/Expertise-L7_HA_%E2%80%A2_VPN_%E2%80%A2_DNS%2FTLS_%E2%80%A2_Monitoring-0891b2?style=flat-square&labelColor=131129)
+![Mindset](https://img.shields.io/badge/Mindset-Diagnose_%E2%80%A2_Fix_%E2%80%A2_Automate-6d28d9?style=flat-square&labelColor=131129)
 
 <br/>
 
@@ -39,28 +39,28 @@
 ```typescript
 const jithin = {
   role: "Linux Systems & Infrastructure Engineer",
-  specialties: ["Linux & Infrastructure", "DevOps & Automation", "Requirement-Driven Builds"],
   education: "Masters",
-  focus: [
-    "Resilient Linux Systems & Containerized Infrastructure",
-    "Automation Pipelines, Scripting & Operational Tooling",
-    "Building Whatever the Requirement Demands",
+  expertise: [
+    "L7 High Availability, Proxies (Nginx / Apache) & TLS",
+    "Networking, DNS, VPN Tunnels & Firewall Routing",
+    "Linux (Ubuntu), Hypervisors, Docker & Server Patching",
+    "Prometheus, Grafana Monitoring & Alerting Pipelines",
   ],
-  approach: {
-    infrastructure: "Design, harden & automate Linux and container stacks",
-    automation: "Eliminate manual toil with Python, Bash & Ansible",
-    execution: "Built custom tools & apps before — ready to build anything needed",
-    problemSolving: "Diagnose root causes fast and ship clean solutions",
+  whatIFix: {
+    edge: "L7 HA failover, proxy timeouts, DNS & TLS issues",
+    infra: "Hypervisors, Linux/Ubuntu hosts, Docker & patching",
+    observability: "Prometheus exporters, Grafana dashboards & alerts",
+    automation: "Ansible playbooks, Bash/Python & custom builds",
   },
-  philosophy: "No fixed box — understand the problem, meet the requirement, deliver.",
+  philosophy: "Diagnose the root cause, fix with expertise, and automate it.",
 };
 ```
 
 > *"Simplicity is prerequisite for reliability."*
 > — **Edsger W. Dijkstra**
 
-- ⚡ **Requirement-Driven Execution:** Not boxed into a single framework — whether a project needs Linux automation, custom Python tooling, APIs, or full applications, I have built it before and can build whatever the requirement demands.
-- 🛠️ **Systems-First Mindset:** Focused on root-cause problem solving, reliable infrastructure, clean automation, and maintainable delivery.
+- ⚡ **Fix With Expertise:** From **L7 HA proxies, DNS, TLS, and VPNs** to **hypervisors, Linux/Ubuntu servers, Docker, and Grafana alerting** — I track down root causes cleanly and harden systems against repeat failures.
+- 🛠️ **Build On Demand:** Not limited to one stack — whether the requirement calls for **Ansible automation**, custom **Python/Bash tooling**, or full applications, I have built before and deliver what is needed.
 
 </td>
 <td width="42%" valign="middle" align="center">
@@ -71,19 +71,22 @@ const jithin = {
 
 <div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
 
+## ⚡ What I Fix & Engineer With Expertise
+
+| Domain | Core Technologies | Problems Solved |
+| :--- | :--- | :--- |
+| **L7 HA & Web Edge** | `Nginx` `Apache` `L7 HA` `Reverse & Forward Proxies` `TLS` | Architecting L7 high-availability routing, SSL/TLS termination & renewal, upstream tuning, and resolving `502`/`504` edge bottlenecks. |
+| **Networking, DNS & VPN** | `DNS` `VPN` `TLS` `TCP/IP` `Routing` | Troubleshooting DNS resolution, encrypted VPN tunnels, certificate trust chains, proxy connectivity, and cross-subnet traffic flows. |
+| **Monitoring, Alerts & Patching** | `Prometheus` `Grafana` `Alerting` `Server Patching` | Designing telemetry dashboards, actionable Grafana/Prometheus alert rules, health checks, and disciplined OS & security patching. |
+| **Linux, Hypervisors & Automation** | `Linux` `Ubuntu` `Hypervisors` `Docker` `Ansible` `Python` `Bash` | Managing virtualized hypervisor & container workloads, debugging `systemd`/service failures, and automating fleet operations. |
+
+<div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
+
 ## 🛠 Tech Stack & Engineering Arsenal
 
 <div align="center">
 
-**Languages, Frameworks & Data**
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,bash,c,js,ts,html,css,django,flask,react,tailwind&perline=11" alt="Languages and Frameworks" />
-</a>
-
-<br/><br/>
-
-**Infrastructure, Containers & Databases**
+**Infrastructure, Containers & Observability**
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,docker,ansible,nginx,prometheus,grafana,postgres,mysql,redis&perline=11" alt="Infrastructure and Databases" />
@@ -91,8 +94,25 @@ const jithin = {
 
 <br/><br/>
 
-**Developer Tooling & Workflow**
+**Core Systems, Networking & Edge Capabilities**
 
+![Apache HTTP](https://img.shields.io/badge/Apache_HTTP-D22128?style=flat-square&logo=apache&logoColor=white)
+![L7 High Availability](https://img.shields.io/badge/L7_High_Availability-7c3aed?style=flat-square&logo=nginx&logoColor=white)
+![Reverse & Forward Proxies](https://img.shields.io/badge/Proxies-1e1b4b?style=flat-square&logo=cloudflare&logoColor=38bdf8)
+![VPN Networking](https://img.shields.io/badge/VPN_Networking-88171A?style=flat-square&logo=wireguard&logoColor=white)
+![DNS & TLS](https://img.shields.io/badge/DNS_%26_TLS-0891b2?style=flat-square&logo=letsencrypt&logoColor=white)
+![Hypervisors](https://img.shields.io/badge/Hypervisors-E57000?style=flat-square&logo=proxmox&logoColor=white)
+![Grafana Alerting](https://img.shields.io/badge/Monitoring_%26_Alerts-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Server Patching](https://img.shields.io/badge/Server_Patching-131129?style=flat-square&logo=ubuntu&logoColor=E95420)
+
+<br/><br/>
+
+**Languages, Tooling & On-Demand Builds**
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,bash,c,js,ts,html,css,django,flask,react,tailwind&perline=11" alt="Languages and Frameworks" />
+</a>
+<br/>
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,neovim,vscode,postman,selenium,vim,md&perline=10" alt="Developer Tooling" />
 </a>
