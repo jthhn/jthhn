@@ -115,42 +115,48 @@
     <line x1="714" y1="142" x2="790" y2="142" stroke="url(#accentBeam)" stroke-width="1.5"/>
 
     <!-- Domain Focus Pills -->
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="600">
-      <rect x="134" y="170" width="160" height="30" rx="8" fill="#171530" stroke="#4c1d95" stroke-width="1.1"/>
-      <text x="214" y="189" text-anchor="middle" fill="#e2e8f0">⚡ Linux &amp; Systems</text>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600">
+      <rect x="86" y="170" width="184" height="30" rx="8" fill="#171530" stroke="#4c1d95" stroke-width="1.1"/>
+      <text x="178" y="189" text-anchor="middle" fill="#e2e8f0">⚡ Linux &amp; Hypervisors</text>
 
-      <rect x="306" y="170" width="176" height="30" rx="8" fill="#171530" stroke="#4c1d95" stroke-width="1.1"/>
-      <text x="394" y="189" text-anchor="middle" fill="#e2e8f0">⚙ DevOps &amp; Automation</text>
+      <rect x="282" y="170" width="194" height="30" rx="8" fill="#171530" stroke="#4c1d95" stroke-width="1.1"/>
+      <text x="379" y="189" text-anchor="middle" fill="#e2e8f0">◈ L7 HA, DNS &amp; VPN</text>
 
-      <rect x="494" y="170" width="170" height="30" rx="8" fill="#171530" stroke="#0e7490" stroke-width="1.1"/>
-      <text x="579" y="189" text-anchor="middle" fill="#e2e8f0">&lt;/&gt; Build On Demand</text>
+      <rect x="488" y="170" width="196" height="30" rx="8" fill="#171530" stroke="#0e7490" stroke-width="1.1"/>
+      <text x="586" y="189" text-anchor="middle" fill="#e2e8f0">🛡 Hardening, SIEM &amp; TLS</text>
 
-      <rect x="676" y="170" width="150" height="30" rx="8" fill="#171530" stroke="#0e7490" stroke-width="1.1"/>
-      <text x="751" y="189" text-anchor="middle" fill="#e2e8f0">◈ Problem Solver</text>
+      <rect x="696" y="170" width="178" height="30" rx="8" fill="#171530" stroke="#0e7490" stroke-width="1.1"/>
+      <text x="785" y="189" text-anchor="middle" fill="#e2e8f0">⚙ Alerts &amp; Automation</text>
     </g>
 
     <!-- Bottom Tech Chip Strip -->
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
-      <rect x="214" y="218" width="66" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="247" y="234" text-anchor="middle" fill="#a5f3fc">Linux</text>
+      <rect x="132" y="218" width="66" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="165" y="234" text-anchor="middle" fill="#a5f3fc">Linux</text>
 
-      <rect x="288" y="218" width="72" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="324" y="234" text-anchor="middle" fill="#c4b5fd">Python</text>
+      <rect x="206" y="218" width="72" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="242" y="234" text-anchor="middle" fill="#c4b5fd">Docker</text>
 
-      <rect x="368" y="218" width="62" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="399" y="234" text-anchor="middle" fill="#a5f3fc">Bash</text>
+      <rect x="286" y="218" width="66" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="319" y="234" text-anchor="middle" fill="#a5f3fc">Nginx</text>
 
-      <rect x="438" y="218" width="72" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="474" y="234" text-anchor="middle" fill="#c4b5fd">Docker</text>
+      <rect x="360" y="218" width="72" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="396" y="234" text-anchor="middle" fill="#c4b5fd">Apache</text>
 
-      <rect x="518" y="218" width="76" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="556" y="234" text-anchor="middle" fill="#a5f3fc">Ansible</text>
+      <rect x="440" y="218" width="76" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="478" y="234" text-anchor="middle" fill="#a5f3fc">Ansible</text>
 
-      <rect x="602" y="218" width="66" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="635" y="234" text-anchor="middle" fill="#c4b5fd">Nginx</text>
+      <rect x="524" y="218" width="78" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="563" y="234" text-anchor="middle" fill="#c4b5fd">Grafana</text>
 
-      <rect x="676" y="218" width="70" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
-      <text x="711" y="234" text-anchor="middle" fill="#a5f3fc">CI/CD</text>
+      <rect x="610" y="218" width="96" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="658" y="234" text-anchor="middle" fill="#a5f3fc">Prometheus</text>
+
+      <rect x="714" y="218" width="54" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="741" y="234" text-anchor="middle" fill="#c4b5fd">VPN</text>
+
+      <rect x="776" y="218" width="54" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="803" y="234" text-anchor="middle" fill="#a5f3fc">TLS</text>
     </g>
 
     <!-- Outer Border -->

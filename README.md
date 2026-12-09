@@ -7,7 +7,7 @@
 
 <!-- Animated Typing Headline -->
 <a href="https://github.com/jthhn">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=A855F7&center=true&vCenter=true&width=780&lines=Linux+Systems+%26+Infrastructure+Engineer;Fixing+L7+HA%2C+Proxies%2C+DNS%2C+TLS+%26+VPN+Architecture;Prometheus+%26+Grafana+Alerting+%C2%B7+Docker+%C2%B7+Ansible+%C2%B7+Hypervisors;I+Build+%26+Fix+Whatever+the+Requirement+Demands" alt="Animated Engineer Headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1000&color=A855F7&center=true&vCenter=true&width=760&height=40&lines=Linux+Systems+%26+Infrastructure+Engineer;L7+HA+%C2%B7+Proxies+%C2%B7+DNS+%C2%B7+TLS+%C2%B7+VPN+Architecture;Prometheus+%26+Grafana+Alerts+%C2%B7+SIEM+%C2%B7+Hardening;Docker+%C2%B7+Ansible+%C2%B7+Hypervisors+%C2%B7+Server+Patching;I+Diagnose%2C+Fix+%26+Build+Whatever+Is+Required" alt="Animated Engineer Headline" />
 </a>
 
 <br/>
