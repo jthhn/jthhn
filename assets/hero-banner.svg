@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-label="Jithin A M — MCA, Systems and Software Engineer">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090b16"/>
+      <stop offset="50%" stop-color="#131129"/>
+      <stop offset="100%" stop-color="#1d1338"/>
+    </linearGradient>
+    <radialGradient id="nebulaPurple" cx="25%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaCyan" cx="78%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6d28d9" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="accentBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e9d5ff" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#a855f7" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="bannerClip">
+      <rect width="960" height="320" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Background -->
+    <rect width="960" height="320" fill="url(#skyGrad)"/>
+    <rect width="960" height="320" fill="url(#nebulaPurple)"/>
+    <rect width="960" height="320" fill="url(#nebulaCyan)"/>
+
+    <!-- Subtle Perspective Tech Grid -->
+    <g stroke="#2e2654" stroke-opacity="0.35" stroke-width="0.8">
+      <line x1="0" y1="60" x2="960" y2="60"/>
+      <line x1="0" y1="120" x2="960" y2="120"/>
+      <line x1="0" y1="180" x2="960" y2="180"/>
+      <line x1="0" y1="240" x2="960" y2="240"/>
+      <line x1="120" y1="0" x2="120" y2="320"/>
+      <line x1="240" y1="0" x2="240" y2="320"/>
+      <line x1="360" y1="0" x2="360" y2="320"/>
+      <line x1="480" y1="0" x2="480" y2="320"/>
+      <line x1="600" y1="0" x2="600" y2="320"/>
+      <line x1="720" y1="0" x2="720" y2="320"/>
+      <line x1="840" y1="0" x2="840" y2="320"/>
+    </g>
+
+    <!-- Twinkling Stars -->
+    <g fill="#e9d5ff">
+      <circle cx="88" cy="48" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="164" cy="84" r="1.1"><animate attributeName="opacity" values="0.8;0.15;0.8" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="235" cy="40" r="1.6"><animate attributeName="opacity" values="0.3;0.95;0.3" dur="4.0s" repeatCount="indefinite"/></circle>
+      <circle cx="690" cy="46" r="1.3"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="758" cy="76" r="1.0"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="912" cy="112" r="1.5"><animate attributeName="opacity" values="0.7;0.15;0.7" dur="3.7s" repeatCount="indefinite"/></circle>
+      <circle cx="70" cy="150" r="1.2" fill="#67e8f9"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.2s" repeatCount="indefinite"/></circle>
+      <circle cx="892" cy="44" r="1.3" fill="#67e8f9"><animate attributeName="opacity" values="0.85;0.2;0.85" dur="2.9s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Glowing Crescent Moon (top-right aesthetic accent) -->
+    <circle cx="842" cy="74" r="56" fill="url(#moonGlow)"/>
+    <path d="M 852 44 A 30 30 0 1 0 874 96 A 24 24 0 1 1 852 44 Z" fill="#f3e8ff" opacity="0.9"/>
+
+    <!-- Minimal Nocturnal City / Server Rack Skyline Silhouette at Bottom -->
+    <path d="M0,320 L0,274 L32,274 L32,256 L58,256 L58,280 L84,280 L84,242 L116,242 L116,268 L142,268 L142,286 L176,286 L176,260 L204,260 L204,292 L248,292 L248,274 L282,274 L282,296 L678,296 L678,270 L712,270 L712,248 L748,248 L748,276 L782,276 L782,238 L818,238 L818,266 L854,266 L854,252 L890,252 L890,280 L924,280 L924,262 L960,262 L960,320 Z" fill="#171333" opacity="0.92"/>
+    <path d="M0,320 L0,290 L44,290 L44,272 L76,272 L76,294 L126,294 L126,276 L160,276 L160,300 L800,300 L800,278 L838,278 L838,264 L874,264 L874,288 L918,288 L918,274 L960,274 L960,320 Z" fill="#0d0b1e" opacity="0.95"/>
+
+    <!-- Skyline Server Window Lights -->
+    <g fill="#a855f7" opacity="0.65">
+      <rect x="92" y="252" width="4" height="4" rx="1"/>
+      <rect x="102" y="252" width="4" height="4" rx="1"/>
+      <rect x="92" y="262" width="4" height="4" rx="1" fill="#38bdf8"/>
+      <rect x="790" y="248" width="4" height="4" rx="1"/>
+      <rect x="802" y="248" width="4" height="4" rx="1" fill="#38bdf8"/>
+      <rect x="790" y="258" width="4" height="4" rx="1"/>
+      <rect x="862" y="262" width="4" height="4" rx="1" fill="#38bdf8"/>
+    </g>
+
+    <!-- Animated Signal Traces -->
+    <path d="M 36 226 H 160 L 184 202 H 268" fill="none" stroke="#4c1d95" stroke-width="1.4" opacity="0.7"/>
+    <path d="M 924 226 H 800 L 776 202 H 692" fill="none" stroke="#0e7490" stroke-width="1.4" opacity="0.7"/>
+    <circle r="3" fill="#c084fc">
+      <animateMotion dur="3.6s" repeatCount="indefinite" path="M 36 226 H 160 L 184 202 H 268"/>
+    </circle>
+    <circle r="3" fill="#38bdf8">
+      <animateMotion dur="3.6s" begin="1.2s" repeatCount="indefinite" path="M 924 226 H 800 L 776 202 H 692"/>
+    </circle>
+
+    <!-- Top Terminal Command Prompt -->
+    <text x="480" y="54" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#c084fc" letter-spacing="1.2">&gt; ./solve --scale --resilience</text>
+
+    <!-- Main Name -->
+    <line x1="320" y1="84" x2="320" y2="118" stroke="#38bdf8" stroke-width="4" stroke-linecap="round">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </line>
+    <text x="488" y="116" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="3.5" fill="url(#nameGrad)">JITHIN A M</text>
+
+    <!-- Subtitle with Accent Lines -->
+    <line x1="214" y1="142" x2="288" y2="142" stroke="url(#accentBeam)" stroke-width="1.5"/>
+    <text x="480" y="146" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="2" fill="#cbd5e1">MCA  ·  SYSTEMS &amp; SOFTWARE ENGINEER</text>
+    <line x1="672" y1="142" x2="746" y2="142" stroke="url(#accentBeam)" stroke-width="1.5"/>
+
+    <!-- Domain Focus Pills -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="600">
+      <rect x="134" y="170" width="160" height="30" rx="8" fill="#171530" stroke="#4c1d95" stroke-width="1.1"/>
+      <text x="214" y="189" text-anchor="middle" fill="#e2e8f0">&lt;/&gt; Full-Stack &amp; APIs</text>
+
+      <rect x="306" y="170" width="176" height="30" rx="8" fill="#171530" stroke="#4c1d95" stroke-width="1.1"/>
+      <text x="394" y="189" text-anchor="middle" fill="#e2e8f0">⚡ Linux &amp; HA Infra</text>
+
+      <rect x="494" y="170" width="170" height="30" rx="8" fill="#171530" stroke="#0e7490" stroke-width="1.1"/>
+      <text x="579" y="189" text-anchor="middle" fill="#e2e8f0">🛡 PKI &amp; Net Security</text>
+
+      <rect x="676" y="170" width="150" height="30" rx="8" fill="#171530" stroke="#0e7490" stroke-width="1.1"/>
+      <text x="751" y="189" text-anchor="middle" fill="#e2e8f0">◈ Problem Solver</text>
+    </g>
+
+    <!-- Bottom Tech Chip Strip -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+      <rect x="214" y="218" width="72" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="250" y="234" text-anchor="middle" fill="#a5f3fc">Python</text>
+
+      <rect x="294" y="218" width="66" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="327" y="234" text-anchor="middle" fill="#c4b5fd">Linux</text>
+
+      <rect x="368" y="218" width="72" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="404" y="234" text-anchor="middle" fill="#a5f3fc">Docker</text>
+
+      <rect x="448" y="218" width="76" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="486" y="234" text-anchor="middle" fill="#c4b5fd">Ansible</text>
+
+      <rect x="532" y="218" width="84" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="574" y="234" text-anchor="middle" fill="#a5f3fc">eBPF/XDP</text>
+
+      <rect x="624" y="218" width="66" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="657" y="234" text-anchor="middle" fill="#c4b5fd">Nginx</text>
+
+      <rect x="698" y="218" width="70" height="24" rx="6" fill="#0f1224" stroke="#312e81" stroke-width="1"/>
+      <text x="733" y="234" text-anchor="middle" fill="#a5f3fc">Django</text>
+    </g>
+
+    <!-- Outer Border -->
+    <rect x="1" y="1" width="958" height="318" rx="17" fill="none" stroke="url(#borderGrad)" stroke-width="1.6"/>
+  </g>
+</svg>

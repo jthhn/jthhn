@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="330" viewBox="0 0 440 330" role="img" aria-label="Project 01: Katran eBPF/XDP L4 Load Balancer">
+  <defs>
+    <linearGradient id="c1bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0f1d"/>
+      <stop offset="100%" stop-color="#191334"/>
+    </linearGradient>
+    <linearGradient id="c1art" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171230"/>
+      <stop offset="100%" stop-color="#27194d"/>
+    </linearGradient>
+    <clipPath id="c1clip">
+      <rect width="440" height="330" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#c1clip)">
+    <rect width="440" height="330" fill="url(#c1bg)"/>
+
+    <!-- Illustration Header Panel -->
+    <rect x="14" y="14" width="412" height="148" rx="12" fill="url(#c1art)" stroke="#3b2d6b" stroke-width="1"/>
+    <!-- Stars & Moon -->
+    <circle cx="52" cy="40" r="1.3" fill="#e9d5ff" opacity="0.7"/>
+    <circle cx="118" cy="30" r="1.1" fill="#67e8f9" opacity="0.7"/>
+    <circle cx="312" cy="36" r="1.4" fill="#e9d5ff" opacity="0.8"/>
+    <circle cx="386" cy="48" r="24" fill="#a855f7" opacity="0.16"/>
+    <circle cx="386" cy="48" r="14" fill="#f3e8ff" opacity="0.9"/>
+
+    <!-- Badge -->
+    <rect x="26" y="24" width="96" height="22" rx="6" fill="#0f0d22" stroke="#6d28d9" stroke-width="1"/>
+    <text x="74" y="39" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="700" fill="#c4b5fd">PROJECT / 01</text>
+
+    <!-- Network Topology Illustration -->
+    <g transform="translate(38, 62)">
+      <!-- VIP Node -->
+      <rect x="0" y="24" width="76" height="40" rx="8" fill="#13162b" stroke="#38bdf8" stroke-width="1.4"/>
+      <text x="38" y="42" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#38bdf8">VIP</text>
+      <text x="38" y="55" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#94a3b8">L4 Ingress</text>
+
+      <!-- XDP Katran Node -->
+      <rect x="132" y="18" width="96" height="52" rx="9" fill="#1e1542" stroke="#a855f7" stroke-width="1.6"/>
+      <text x="180" y="39" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#e9d5ff">eBPF / XDP</text>
+      <text x="180" y="54" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#38bdf8">Katran IPIP</text>
+
+      <!-- Backends -->
+      <rect x="284" y="4" width="80" height="24" rx="6" fill="#13162b" stroke="#4c1d95" stroke-width="1.2"/>
+      <text x="324" y="19" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#cbd5e1">Backend 01</text>
+      <rect x="284" y="34" width="80" height="24" rx="6" fill="#13162b" stroke="#4c1d95" stroke-width="1.2"/>
+      <text x="324" y="49" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#cbd5e1">Backend 02</text>
+      <rect x="284" y="64" width="80" height="24" rx="6" fill="#13162b" stroke="#4c1d95" stroke-width="1.2"/>
+      <text x="324" y="79" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#cbd5e1">DSR Return</text>
+
+      <!-- Paths + Animated Packets -->
+      <line x1="76" y1="44" x2="132" y2="44" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M 228 40 L 284 16" fill="none" stroke="#a855f7" stroke-width="1.4"/>
+      <path d="M 228 44 L 284 46" fill="none" stroke="#a855f7" stroke-width="1.4"/>
+      <path d="M 228 48 L 284 76" fill="none" stroke="#22d3ee" stroke-width="1.4" stroke-dasharray="3 3"/>
+
+      <circle r="3" fill="#38bdf8"><animateMotion dur="1.6s" repeatCount="indefinite" path="M 76 44 L 132 44"/></circle>
+      <circle r="2.8" fill="#c084fc"><animateMotion dur="1.5s" begin="0.3s" repeatCount="indefinite" path="M 228 40 L 284 16"/></circle>
+      <circle r="2.8" fill="#c084fc"><animateMotion dur="1.5s" begin="0.8s" repeatCount="indefinite" path="M 228 44 L 284 46"/></circle>
+      <circle r="2.8" fill="#34d399"><animateMotion dur="1.8s" begin="0.5s" repeatCount="indefinite" path="M 284 76 L 228 48"/></circle>
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text x="20" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Katran eBPF/XDP L4 Load Balancer</text>
+    <text x="20" y="210" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#a855f7" letter-spacing="0.8">KERNEL-LEVEL NETWORKING · DSR BENCHMARK</text>
+
+    <!-- Description -->
+    <text x="20" y="234" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#cbd5e1">Built Meta Katran from source and benchmarked an isolated</text>
+    <text x="20" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#cbd5e1">NetNS + IP-in-IP DSR topology: 40,000 concurrent requests,</text>
+    <text x="20" y="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#67e8f9" font-weight="600">0 failures, ~16,700 req/s sustained throughput.</text>
+
+    <!-- Tech Pills -->
+    <g font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">
+      <rect x="20" y="288" width="76" height="24" rx="6" fill="#171530" stroke="#4c1d95" stroke-width="1"/>
+      <text x="58" y="304" text-anchor="middle" fill="#e2e8f0">eBPF/XDP</text>
+      <rect x="104" y="288" width="60" height="24" rx="6" fill="#171530" stroke="#4c1d95" stroke-width="1"/>
+      <text x="134" y="304" text-anchor="middle" fill="#e2e8f0">NetNS</text>
+      <rect x="172" y="288" width="52" height="24" rx="6" fill="#171530" stroke="#0e7490" stroke-width="1"/>
+      <text x="198" y="304" text-anchor="middle" fill="#a5f3fc">DSR</text>
+      <rect x="232" y="288" width="60" height="24" rx="6" fill="#171530" stroke="#0e7490" stroke-width="1"/>
+      <text x="262" y="304" text-anchor="middle" fill="#a5f3fc">Nginx</text>
+
+      <!-- Status Pill -->
+      <rect x="306" y="288" width="114" height="24" rx="12" fill="#7c3aed" fill-opacity="0.25" stroke="#a855f7" stroke-width="1"/>
+      <circle cx="320" cy="300" r="3.2" fill="#34d399"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+      <text x="369" y="304" text-anchor="middle" fill="#f3e8ff">16.7k req/s</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="438.5" height="328.5" rx="15.5" fill="none" stroke="#312e81" stroke-width="1.5"/>
+  </g>
+</svg>

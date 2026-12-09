@@ -1,123 +1,201 @@
 <div align="center">
 
-<!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:16324f,100:238636&height=200&section=header&text=Jithin%20A%20M&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Linux%20Infrastructure%20%E2%80%A2%20Automation%20%E2%80%A2%20Software%20Engineering&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Jithin A M Header" />
+<!-- Animated Midnight-Violet Hero Banner -->
+<img src="./assets/hero-banner.svg" width="100%" alt="Jithin A M — MCA, Systems & Software Engineer" />
+
+<br/><br/>
 
 <!-- Animated Typing Headline -->
-<a href="https://jthhn.github.io/Portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Linux+Developer+Trainee+%7C+Python+%26+Infrastructure+Automation;MCA+Student+%40+Amrita+University+%7C+CS+Graduate+(2023);Networking+%E2%80%A2+Proxmox+%E2%80%A2+Docker+%E2%80%A2+Vault+PKI+%E2%80%A2+eBPF%2FXDP;Building+Secure%2C+Reliable+%26+Automated+Systems" alt="Typing SVG" />
+<a href="https://github.com/jthhn">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=A855F7&center=true&vCenter=true&width=760&lines=MCA+%40+Amrita+University+%C2%B7+Systems+%26+Software+Engineer;Solving+Complex+Infrastructure%2C+Networking+%26+Backend+Problems;eBPF%2FXDP+Load+Balancing+%C2%B7+Zero-Touch+PKI+%C2%B7+HA+Reverse+Proxies;Python+%C2%B7+Linux+%C2%B7+Docker+%C2%B7+Ansible+%C2%B7+Django+%C2%B7+Proxmox" alt="Animated Engineer Headline" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=58A6FF)](https://jthhn.github.io/Portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/jthhn)
-[![Repositories](https://img.shields.io/badge/Repositories-0d1117?style=for-the-badge&logo=git&logoColor=7ee787)](https://github.com/jthhn?tab=repositories)
+<!-- Identity & Mindset Pills -->
+![MCA](https://img.shields.io/badge/MCA-Amrita_University-7c3aed?style=flat-square&labelColor=131129)
+![Focus](https://img.shields.io/badge/Focus-Systems_%26_Software_Engineering-0891b2?style=flat-square&labelColor=131129)
+![Mindset](https://img.shields.io/badge/Mindset-Architect_%E2%80%A2_Automate_%E2%80%A2_Solve-6d28d9?style=flat-square&labelColor=131129)
+
+<br/>
+
+<!-- Connect Buttons -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jithin-a-m-)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=c084fc)](https://github.com/jthhn?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1e1b4b?style=for-the-badge&logo=githubpages&logoColor=38bdf8)](https://jthhn.github.io/Portfolio/)
+[![Email](https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jithinam530@gmail.com)
 
 </div>
 
----
+<br/>
+<div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
 
-## 👨‍💻 About Me
+## ✦ About Me
 
-<img align="right" width="380" src="./assets/side-terminal.svg" alt="Jithin A M Terminal Summary" />
+<table>
+<tr>
+<td width="58%" valign="top">
 
-I am a **Linux Developer Trainee** *(since February 2026)* and **Master of Computer Applications (MCA)** student at **Amrita University**, with a **Computer Science** undergraduate background *(2023)* and prior internship experience in **Python & Django** backend development.
+```typescript
+const jithin = {
+  degree: "Master of Computer Applications (MCA) — Amrita University",
+  background: "B.Sc. Computer Science · Python & Django Engineering",
+  focus: [
+    "Linux Infrastructure & High-Availability Systems",
+    "Kernel-Level Networking (eBPF/XDP) & Security",
+    "Automation Pipelines & Full-Stack Backends",
+  ],
+  whatISolve: {
+    scale: "16.7k+ req/s L4 load balancing with 0 failures",
+    security: "Zero-touch Vault PKI, ACME & TLS lifecycles",
+    reliability: "Centralized HA proxies & legacy migrations",
+    software: "REST APIs, data engines & resilient web apps",
+  },
+  philosophy: "Engineer solutions that hold up under real production load.",
+};
+```
 
-My work sits at the intersection of **software engineering and Linux infrastructure** — automating operational workflows with Python and Ansible, managing virtualized and containerized workloads, hardening TLS/PKI lifecycles, and troubleshooting production networking and proxy layers while maintaining high service availability.
+> *"Simplicity is prerequisite for reliability."*
+> — **Edsger W. Dijkstra**
 
-- 💼 **Experience:** Linux Developer Trainee *(2026–Present)* · Python & Django Development Intern
-- 🎓 **Education:** Pursuing **MCA** at **Amrita University** · B.Sc. Computer Science *(2023)*
-- 🛠️ **Primary Stack:** Python, Bash, Linux (Ubuntu/Debian), Docker, Ansible, Nginx, Proxmox, HashiCorp Vault
-- 🌐 **Networking & Labs:** Katran eBPF/XDP L4 Load Balancing, Keepalived VIP, WireGuard, NetBird, Squid, Unbound DNS
-- 📚 **Currently Deepening:** CCNA Networking, Kubernetes, Podman, CI/CD Pipelines, Infrastructure as Code & SRE
+- ⚡ **Problem-First Engineering:** I step straight into hard bottlenecks — from `502`/`504` upstream failures and inter-subnet routing to zero-downtime OS upgrades and automated PKI pipelines.
+- 🛠️ **Full-Spectrum Ownership:** Equally at home designing **Python/Django APIs**, tuning **Linux kernels & Docker stacks**, or automating multi-host infrastructure with **Ansible**.
 
-<br clear="right"/>
+</td>
+<td width="42%" valign="middle" align="center">
+  <img src="./assets/night-coder.gif" width="100%" alt="Late-Night Systems Engineering Workspace" />
+</td>
+</tr>
+</table>
 
----
+<div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
 
-## 🧰 Tech Stack & Infrastructure Toolbox
+## 🛠 Tech Stack & Engineering Arsenal
 
 <div align="center">
 
-<!-- Core Languages, Frameworks, Containers & Tools -->
+**Languages, Frameworks & Data**
+
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,python,bash,django,react,js,ts,html,tailwind,docker,ansible&perline=13" alt="Core Stack Icons" />
-</a>
-<br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=nginx,prometheus,grafana,postgres,mysql,redis,git,github,gitlab,gitea,neovim,vscode&perline=12" alt="Infra and Dev Tools Icons" />
+  <img src="https://skillicons.dev/icons?i=python,bash,c,js,ts,html,css,django,flask,react,tailwind&perline=11" alt="Languages and Frameworks" />
 </a>
 
 <br/><br/>
 
-<!-- Specialized Infrastructure, Security & Networking Badges -->
+**Infrastructure, Containers & Observability**
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,docker,ansible,nginx,prometheus,grafana,postgres,mysql,redis&perline=11" alt="Infrastructure and Databases" />
+</a>
+
+<br/><br/>
+
+**Developer Tooling & Workflow**
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,neovim,vscode,postman,selenium,vim,md&perline=9" alt="Developer Tooling" />
+</a>
+
+<br/><br/>
+
+**Specialized Systems, Networking & Security**
+
 ![Proxmox VE](https://img.shields.io/badge/Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![KVM / QEMU](https://img.shields.io/badge/KVM_%2F_QEMU-0d1117?style=flat-square&logo=linux&logoColor=7ee787)
+![KVM / QEMU](https://img.shields.io/badge/KVM_%2F_QEMU-131129?style=flat-square&logo=linux&logoColor=38bdf8)
 ![HashiCorp Vault](https://img.shields.io/badge/HashiCorp_Vault-FFEC6E?style=flat-square&logo=vault&logoColor=black)
+![Katran eBPF/XDP](https://img.shields.io/badge/Katran_eBPF%2FXDP-6d28d9?style=flat-square&logo=meta&logoColor=white)
+![Keepalived VIP](https://img.shields.io/badge/Keepalived_VIP-0891b2?style=flat-square&logo=linux&logoColor=white)
 ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
-![Let's Encrypt / ACME](https://img.shields.io/badge/ACME_%2F_Certbot-003A70?style=flat-square&logo=letsencrypt&logoColor=white)
-![Keepalived](https://img.shields.io/badge/Keepalived_VIP-1f6feb?style=flat-square&logo=linux&logoColor=white)
-![Squid Proxy](https://img.shields.io/badge/Squid_Proxy-2b555c?style=flat-square&logo=linux&logoColor=white)
-![Authentik](https://img.shields.io/badge/Authentik_SSO-FD4B2D?style=flat-square&logo=authentik&logoColor=white)
+![ACME / Certbot](https://img.shields.io/badge/ACME_%2F_Certbot-003A70?style=flat-square&logo=letsencrypt&logoColor=white)
+![Authentik SSO](https://img.shields.io/badge/Authentik_SSO-FD4B2D?style=flat-square&logo=authentik&logoColor=white)
 ![YubiKey FIDO2](https://img.shields.io/badge/YubiKey_%2F_FIDO2-9ACA3C?style=flat-square&logo=yubico&logoColor=black)
-![Katran eBPF](https://img.shields.io/badge/Katran_eBPF%2FXDP-0467DF?style=flat-square&logo=meta&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache_HTTP-D22128?style=flat-square&logo=apache&logoColor=white)
+![Squid Proxy](https://img.shields.io/badge/Squid_Proxy-1e1b4b?style=flat-square&logo=linux&logoColor=a5f3fc)
+![Unbound DNS](https://img.shields.io/badge/Unbound_DNS-1e1b4b?style=flat-square&logo=cloudflare&logoColor=38bdf8)
 ![Postfix & Dovecot](https://img.shields.io/badge/Postfix_%26_Dovecot-21262d?style=flat-square&logo=maildotru&logoColor=white)
-![iRedMail](https://img.shields.io/badge/iRedMail_%2F_SOGo-1b3742?style=flat-square&logo=thunderbird&logoColor=white)
-![Unbound DNS](https://img.shields.io/badge/Unbound_DNS-2b555c?style=flat-square&logo=cloudflare&logoColor=white)
-![PatchMon](https://img.shields.io/badge/PatchMon-238636?style=flat-square&logo=linux&logoColor=white)
 ![Blackbox Exporter](https://img.shields.io/badge/Blackbox_Exporter-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![PatchMon](https://img.shields.io/badge/PatchMon-7c3aed?style=flat-square&logo=linux&logoColor=white)
 
 </div>
 
----
+<div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
 
-## 🚀 Key Projects & Practical Engineering
+## 🚀 Featured Engineering & Projects
 
-| Project / Workstream | Technologies | Highlights & Impact |
-| :--- | :--- | :--- |
-| **Automated SSL/TLS Lifecycle** | `Python` `Ansible` `Vault` `Certbot` `acme.sh` `Systemd` | Automated cert issuance/renewal via Vault AppRole, chain & SAN validation, key-matching, fingerprint comparison, read-only audits & isolated fixture testing. |
-| **SSL Cert Monitoring Dashboard** | `Python` `Tailwind` `Docker` `Nginx` `Bash` `SSH` | Centralized expiry & inventory dashboard with `systemd`-driven metadata sync, cached fallback during sync failures, and zero private-key transfer. |
-| **HA Reverse Proxy Architecture** | `Nginx` `Keepalived` `TLS` `Docker` | Centralized SSL/TLS termination, reusable upstream/security policies, VIP failover, containerized monitoring proxy, and inter-subnet debugging. |
-| **Katran eBPF/XDP L4 Load Balancer** | `Katran` `eBPF/XDP` `NetNS` `IP-in-IP` `DSR` `Nginx` | Built from source & benchmarked isolated NetNS + DSR lab: **40,000 concurrent requests**, **0 failures**, **~16,700 req/s** throughput. |
-| **Legacy Mail Modernization** | `Ubuntu` `Postfix` `Dovecot` `iRedMail` `Roundcube` `SOGo` | Upgraded `14.04 LTS → 22.04 LTS` under restricted repository/proxy policies, migrated Roundcube DB, and resolved ClamAV/MySQL/service compatibility. |
-| **Observability & Patching Stack** | `Prometheus` `Grafana` `Blackbox` `PatchMon` `Redis` | Deployed containerized endpoint/cert monitoring behind HTTPS Nginx proxies and PatchMon with PostgreSQL/Redis backups and healthchecks. |
-| **Restricted Network & Proxy Ops** | `Squid` `HTTPS CONNECT` `APT Proxy` | Managed offline/restricted-internet Linux hosts using Squid forward proxies, internal APT repos, and certificate trust troubleshooting. |
-| **Linux Workstation & Dotfiles** | `Neovim` `LazyVim` `Kitty` `Yazi` `Stow` `SSHFS` | Version-controlled dotfiles and SSH/SSHFS remote infrastructure editing workflow. |
+<div align="center">
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./assets/project-01-ebpf.svg" width="100%" alt="Project 01: Katran eBPF/XDP L4 Load Balancer" />
+    </td>
+    <td width="50%" align="center">
+      <img src="./assets/project-02-pki.svg" width="100%" alt="Project 02: Automated PKI & SSL Telemetry" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./assets/project-03-ha-proxy.svg" width="100%" alt="Project 03: HA Proxy & Production Systems" />
+    </td>
+    <td width="50%" align="center">
+      <img src="./assets/project-04-backend.svg" width="100%" alt="Project 04: Python Core & Full-Stack APIs" />
+    </td>
+  </tr>
+</table>
+</div>
 
 <details>
-<summary><strong>View Core Competencies & Troubleshooting Scope</strong></summary>
+<summary><strong>▸ ◆ Deep Dive: Architecture, Benchmarks & Public Repositories</strong></summary>
 <br/>
 
-- **Linux & Virtualization:** Ubuntu/Debian administration, `systemd` services & timers, SSH key hardening, Proxmox VE, KVM/QEMU, iPXE, Apache Guacamole, Ceph/ZFS/RAID/NFS fundamentals.
-- **Networking & Security:** TCP/IP, IPv4 subnetting, VLANs, NAT, DNS, L4/L7 load balancing, WireGuard, NetBird, OpenSSL/PKI, DNS-01 ACME, Authentik SSO, YubiKey/FIDO2, OpenPGP.
-- **Production Troubleshooting:** Linux service failures, DNS/TLS/SSH errors, HTTP `502`/`504` & upstream timeouts, firewall/inter-subnet routing, container networking, and legacy package conflicts.
-- **Engineering Practices:** Automation-first mindset, read-only inspection prior to production changes, isolated test environments, backup-before-change discipline, and clear documentation.
+| Domain / Repository | Stack | What Was Built & Solved |
+| :--- | :--- | :--- |
+| **Katran eBPF/XDP L4 Load Balancer** | `Katran` `eBPF/XDP` `NetNS` `IP-in-IP` `DSR` `Nginx` | Built from source and benchmarked an isolated NetNS + Direct Server Return topology: **40,000 concurrent requests**, **0 failures**, **~16,700 req/s** throughput. |
+| **Zero-Touch SSL/TLS & PKI Pipeline** | `Python` `Ansible` `Vault` `Certbot` `acme.sh` `Systemd` | Automated cert issuance/renewal via Vault AppRole with SAN/chain verification, key-to-cert matching, fingerprint checks, read-only audits, and an isolated expiry dashboard with zero private-key transfer. |
+| **HA Reverse Proxy & Observability** | `Nginx` `Keepalived` `Prometheus` `Grafana` `Docker` | Centralized SSL/TLS termination, Keepalived VIP failover, reusable security/upstream templates, and containerized Blackbox + PatchMon monitoring with PostgreSQL/Redis healthchecks. |
+| **Legacy Mail Stack Modernization** | `Ubuntu` `Postfix` `Dovecot` `iRedMail` `Roundcube` `SOGo` | Executed `14.04 LTS → 22.04 LTS` upgrade under restricted proxy/repo constraints, migrated Roundcube DB, and resolved ClamAV/MySQL compatibility without data loss. |
+| **[Pandas_cub](https://github.com/jthhn/Pandas_cub)** | `Python` | Custom DataFrame engine implementing core `pandas`-style data manipulation mechanics from the ground up. |
+| **[recipe-app-api](https://github.com/jthhn/recipe-app-api)** · **[BLOGAPI](https://github.com/jthhn/BLOGAPI)** | `Python` `Django REST Framework` | Modular REST API backends with authentication, structured endpoints, and clean database modeling. |
+| **[ChatApp](https://github.com/jthhn/ChatApp)** · **[linksphere](https://github.com/jthhn/linksphere)** | `Python` `Flask` | Real-time messaging and full-stack Python web applications. |
+| **[CaloreTracker](https://github.com/jthhn/CaloreTracker)** · **[Titanic-Survival-Analysis](https://github.com/jthhn/Titanic-Survival-Analysis)** | `Python` `Pandas` `Seaborn` `HTML` | Interactive calorie-tracking app and exploratory data analysis / visualization notebooks. |
 
 </details>
 
----
+<div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
 
-## 📊 GitHub Activity & Live Contribution Stats
+## 📊 GitHub Analytics & Live Activity
 
 <div align="center">
 
-<!-- Live Contribution Streak & Total Contributions Counter -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jthhn&theme=github-dark-blue&hide_border=true" alt="GitHub Streak Stats" />
+<!-- Live Streak & Total Contributions -->
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jthhn&theme=tokyonight&hide_border=true&ring=A855F7&fire=38BDF8&currStreakLabel=C084FC" alt="GitHub Streak Stats" />
 
 <br/>
 
-<!-- Live Contribution Activity Graph -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jthhn&theme=github_dark" alt="GitHub Profile Contribution Details" />
+<!-- Contribution Activity Graph -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jthhn&theme=tokyonight" width="94%" alt="GitHub Contribution Profile Details" />
 
 <br/>
 
-<!-- Side-by-Side Language & Stats Summary Cards -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jthhn&theme=github_dark" height="175" alt="Top Languages" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jthhn&theme=github_dark" height="175" alt="GitHub Stats" />
+<!-- 2x2 Analytics Grid -->
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jthhn&theme=tokyonight" width="100%" alt="Top Languages by Repo" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jthhn&theme=tokyonight&utcOffset=5.5" width="100%" alt="Commits by Hour (UTC +5:30)" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jthhn&theme=tokyonight" width="100%" alt="GitHub Stats Summary" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jthhn&theme=tokyonight" width="100%" alt="Top Languages by Commit" />
+    </td>
+  </tr>
+</table>
 
-<br/><br/>
+<br/>
 
 <!-- Animated Contribution Snake (powered by .github/workflows/snake.yml) -->
 <picture>
@@ -128,10 +206,6 @@ My work sits at the intersection of **software engineering and Linux infrastruct
 
 </div>
 
----
-
-> *Note: Much of my day-to-day infrastructure work takes place in private environments. This GitHub profile showcases personal experiments, learning labs, and independent implementations.*
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:16324f,100:238636&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b1d6a,100:0891b2&height=110&section=footer" width="100%" alt="Footer Wave" />
 </div>
