@@ -90,15 +90,28 @@ const jithin = {
 
 <div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
 
-## 📊 GitHub Analytics
+## 📊 GitHub Analytics & Commit Activity
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=jthhn&theme=tokyonight&hide_border=true&ring=A855F7&fire=38BDF8&currStreakLabel=C084FC" alt="GitHub Streak Stats" />
 </p>
 
 <p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jthhn&theme=tokyonight" width="96%" alt="GitHub Contribution Profile Details" />
+</p>
+
+<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jthhn&theme=tokyonight" width="48%" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jthhn&theme=tokyonight" width="48%" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jthhn&theme=tokyonight&utcOffset=5.5" width="48%" alt="Commits by Hour (UTC +5:30)" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jthhn&theme=tokyonight" width="48%" alt="Top Languages by Repo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jthhn&theme=tokyonight" width="48%" alt="Top Languages by Commit" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jthhn/jthhn/output/github-contribution-grid-snake-dark.svg" width="96%" alt="GitHub Contribution Snake Telemetry" />
 </p>
 
 <br/>
