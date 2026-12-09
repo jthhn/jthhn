@@ -41,16 +41,16 @@ const jithin = {
   role: "Linux Systems & Infrastructure Engineer",
   education: "Masters",
   expertise: [
-    "L7 High Availability, Proxies (Nginx / Apache) & TLS",
-    "Networking, DNS, VPN Tunnels & Firewall Routing",
+    "L7 High Availability, Proxies (Nginx / Apache) & TLS Certs",
+    "Networking, DNS, VPN Tunnels, Ports & System Hardening",
     "Linux (Ubuntu), Hypervisors, Docker & Server Patching",
-    "Prometheus, Grafana Monitoring & Alerting Pipelines",
+    "Prometheus, Grafana Alerting & SIEM Agent Monitoring",
   ],
   whatIFix: {
-    edge: "L7 HA failover, proxy timeouts, DNS & TLS issues",
-    infra: "Hypervisors, Linux/Ubuntu hosts, Docker & patching",
+    edge: "L7 HA failover, proxy timeouts, DNS & TLS certificates",
+    security: "System hardening, port audits, VPNs & SIEM agents",
+    infra: "Multi-app hosting, hypervisors, Docker & server patching",
     observability: "Prometheus exporters, Grafana dashboards & alerts",
-    automation: "Ansible playbooks, Bash/Python & custom builds",
   },
   philosophy: "Diagnose the root cause, fix with expertise, and automate it.",
 };
@@ -59,7 +59,7 @@ const jithin = {
 > *"Simplicity is prerequisite for reliability."*
 > — **Edsger W. Dijkstra**
 
-- ⚡ **Fix With Expertise:** From **L7 HA proxies, DNS, TLS, and VPNs** to **hypervisors, Linux/Ubuntu servers, Docker, and Grafana alerting** — I track down root causes cleanly and harden systems against repeat failures.
+- ⚡ **Fix With Expertise:** From **L7 HA proxies, DNS, TLS certs, and VPNs** to **system hardening, port security, SIEM agents, hypervisors, Docker, and Grafana alerting** across multi-application environments — I track down root causes cleanly and harden systems against repeat failures.
 - 🛠️ **Build On Demand:** Not limited to one stack — whether the requirement calls for **Ansible automation**, custom **Python/Bash tooling**, or full applications, I have built before and deliver what is needed.
 
 </td>
@@ -75,10 +75,10 @@ const jithin = {
 
 | Domain | Core Technologies | Problems Solved |
 | :--- | :--- | :--- |
-| **L7 HA & Web Edge** | `Nginx` `Apache` `L7 HA` `Reverse & Forward Proxies` `TLS` | Architecting L7 high-availability routing, SSL/TLS termination & renewal, upstream tuning, and resolving `502`/`504` edge bottlenecks. |
-| **Networking, DNS & VPN** | `DNS` `VPN` `TLS` `TCP/IP` `Routing` | Troubleshooting DNS resolution, encrypted VPN tunnels, certificate trust chains, proxy connectivity, and cross-subnet traffic flows. |
-| **Monitoring, Alerts & Patching** | `Prometheus` `Grafana` `Alerting` `Server Patching` | Designing telemetry dashboards, actionable Grafana/Prometheus alert rules, health checks, and disciplined OS & security patching. |
-| **Linux, Hypervisors & Automation** | `Linux` `Ubuntu` `Hypervisors` `Docker` `Ansible` `Python` `Bash` | Managing virtualized hypervisor & container workloads, debugging `systemd`/service failures, and automating fleet operations. |
+| **L7 HA & Web Edge** | `Nginx` `Apache` `L7 HA` `Proxies` `TLS Certs` | Architecting L7 high-availability routing across diverse applications, SSL/TLS cert lifecycles & renewal, upstream tuning, and resolving `502`/`504` edge bottlenecks. |
+| **Security, Hardening & VPN** | `System Hardening` `Ports & Firewalls` `SIEM Agents` `VPN` `DNS` | Locking down listening ports & attack surfaces, deploying and monitoring SIEM agents, hardening Linux hosts, and troubleshooting DNS, TLS trust, and VPN tunnels. |
+| **Monitoring, Alerts & Patching** | `Prometheus` `Grafana` `Alerting` `Server Patching` | Building telemetry dashboards, actionable Grafana/Prometheus alert rules, TLS expiry & app health checks, and disciplined OS & security patching. |
+| **Linux, Hypervisors & Automation** | `Linux` `Ubuntu` `Hypervisors` `Docker` `Ansible` `Python` `Bash` | Managing virtualized hypervisor & multi-app container workloads, debugging `systemd`/service failures, and automating fleet operations. |
 
 <div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
 
@@ -100,7 +100,9 @@ const jithin = {
 ![L7 High Availability](https://img.shields.io/badge/L7_High_Availability-7c3aed?style=flat-square&logo=nginx&logoColor=white)
 ![Reverse & Forward Proxies](https://img.shields.io/badge/Proxies-1e1b4b?style=flat-square&logo=cloudflare&logoColor=38bdf8)
 ![VPN Networking](https://img.shields.io/badge/VPN_Networking-88171A?style=flat-square&logo=wireguard&logoColor=white)
-![DNS & TLS](https://img.shields.io/badge/DNS_%26_TLS-0891b2?style=flat-square&logo=letsencrypt&logoColor=white)
+![DNS & TLS Certs](https://img.shields.io/badge/DNS_%26_TLS_Certs-0891b2?style=flat-square&logo=letsencrypt&logoColor=white)
+![SIEM Agents](https://img.shields.io/badge/SIEM_Agents-6d28d9?style=flat-square&logo=elastic&logoColor=white)
+![System Hardening](https://img.shields.io/badge/System_Hardening_%26_Ports-0f172a?style=flat-square&logo=linux&logoColor=34d399)
 ![Hypervisors](https://img.shields.io/badge/Hypervisors-E57000?style=flat-square&logo=proxmox&logoColor=white)
 ![Grafana Alerting](https://img.shields.io/badge/Monitoring_%26_Alerts-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Server Patching](https://img.shields.io/badge/Server_Patching-131129?style=flat-square&logo=ubuntu&logoColor=E95420)
