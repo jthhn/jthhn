@@ -101,59 +101,6 @@ const jithin = {
 
 <div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
 
-## 🚀 Featured Projects
-
-> *Open-source builds demonstrating my ability to design and ship custom tooling, APIs, and applications on demand.*
-
-<div align="center">
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/jthhn/Pandas_cub">
-        <img src="./assets/project-01-pandas-cub.svg" width="100%" alt="Project 01: Pandas_cub DataFrame Engine" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/jthhn/recipe-app-api">
-        <img src="./assets/project-02-recipe-api.svg" width="100%" alt="Project 02: recipe-app-api Containerized DRF Backend" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/jthhn/-Project-Management">
-        <img src="./assets/project-03-project-mgmt.svg" width="100%" alt="Project 03: Project Management & Blog APIs" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/jthhn/ChatApp">
-        <img src="./assets/project-04-webapps.svg" width="100%" alt="Project 04: Full-Stack Python Web Apps" />
-      </a>
-    </td>
-  </tr>
-</table>
-</div>
-
-<details>
-<summary><strong>▸ ◆ Explore More Open-Source Repositories</strong></summary>
-<br/>
-
-| Repository | Stack | Highlights |
-| :--- | :--- | :--- |
-| **[Pandas_cub](https://github.com/jthhn/Pandas_cub)** | `Python` `NumPy` `Pytest` | Custom DataFrame engine implementing core `pandas`-style data manipulation mechanics and automated unit tests from scratch. |
-| **[recipe-app-api](https://github.com/jthhn/recipe-app-api)** | `Python` `Django REST` `Docker` `GitHub Actions` | Containerized REST API with authentication, media handling, Docker Compose setup, and automated CI test/lint pipelines. |
-| **[-Project-Management](https://github.com/jthhn/-Project-Management)** | `Python` `Django REST` `Docker` | Modular project and task management REST API separating `users`, `projects`, and `tasks` into clean services. |
-| **[BLOGAPI](https://github.com/jthhn/BLOGAPI)** | `Python` `Django REST` | Portfolio blog backend API built with structured REST endpoints and clean data modeling. |
-| **[ChatApp](https://github.com/jthhn/ChatApp)** | `Python` `Flask` `HTML` `CSS` | Real-time chat web application built with Flask and responsive templates. |
-| **[linksphere](https://github.com/jthhn/linksphere)** | `Python` `Django` | Full-stack social web application with user workflows and database persistence. |
-| **[CaloreTracker](https://github.com/jthhn/CaloreTracker)** | `Python` `Django` `HTML` `CSS` | Real-time calorie and meal tracking application for monitoring fitness goals. |
-| **[WebScrapper](https://github.com/jthhn/WebScrapper)** | `Python` | Automated web scraping utility for structured data extraction. |
-| **[Titanic-Survival-Analysis](https://github.com/jthhn/Titanic-Survival-Analysis)** | `Python` `Pandas` `Seaborn` `Matplotlib` | Exploratory data analysis and survival-pattern visualization notebook. |
-
-</details>
-
-<div align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></div>
-
 ## 📊 GitHub Analytics & Live Activity
 
 <div align="center">
